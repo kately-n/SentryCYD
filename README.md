@@ -1,14 +1,22 @@
 # SentryCYD
 
-A pocket-sized wireless intrusion detection system (WIDS) built on the ESP32 "Cheap Yellow Display" (CYD, ESP32-2432S028R).
+**An ESP32-based Wireless Intrusion Detection System (WIDS)**
 
-SentryCYD passively watches the 2.4 GHz airwaves and alerts you on its touchscreen when something looks wrong: a lookalike of your WiFi network, a sudden flood of deauthentication frames, or a network with weak security.
+SentryCYD is a portable wireless security monitoring project built using the ESP32-2432S028R (Cheap Yellow Display). It is designed to passively monitor nearby 2.4 GHz Wi-Fi networks and identify potentially suspicious wireless activity.
 
-> **Detection only.** SentryCYD never transmits attack frames. It is meant for monitoring and auditing networks you own or have permission to test.
+The project explores wireless network security, access point analysis, rogue access point detection, and deauthentication monitoring.
 
+> **Detection only:** SentryCYD does not transmit attack frames. It is intended for monitoring networks you own or have permission to test.
+
+## Project Overview
+
+- **Platform:** ESP32-2432S028R (CYD)
+- **Development Environment:** Arduino IDE
+- **Language:** C++
+- **Display:** 2.8-inch touchscreen
+- **Focus:** Wireless security monitoring and network analysis
 
 ## Features
-
 - [ ] **WiFi auditor**: scans nearby APs and color-codes them by encryption (Open / WEP / WPA / WPA2 / WPA3)
 - [ ] **Rogue AP / evil twin detection**: compares scans against a saved baseline of trusted APs (SSID + BSSID + channel + security) and alerts on lookalikes or downgraded security
 - [ ] **Deauth flood detection**: promiscuous mode counts deauth/disassoc frames per second and alerts when a threshold is crossed
