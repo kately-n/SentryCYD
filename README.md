@@ -17,12 +17,12 @@ The project explores wireless network security, access point analysis, rogue acc
 - **Focus:** Wireless security monitoring and network analysis
 
 ## Features
-- [ ] **WiFi auditor**: scans nearby APs and color-codes them by encryption (Open / WEP / WPA / WPA2 / WPA3)
-- [ ] **Rogue AP / evil twin detection**: compares scans against a saved baseline of trusted APs (SSID + BSSID + channel + security) and alerts on lookalikes or downgraded security
-- [ ] **Deauth flood detection**: promiscuous mode counts deauth/disassoc frames per second and alerts when a threshold is crossed
-- [ ] **Touchscreen UI**: tap to switch between scan, baseline, and monitor screens
-- [ ] **SD card logging**: timestamped alert log in CSV format
-- [ ] **RGB LED alerts**: green = quiet, red = alert
+- [x] **WiFi auditor**: scans nearby APs and color-codes them by encryption (Open / WEP / WPA / WPA2 / WPA3)
+- [x] **Rogue AP / evil twin detection**: compares scans against a saved baseline of trusted APs (SSID + BSSID + channel + security) and alerts on lookalikes or downgraded security
+- [x] **Deauth flood detection**: promiscuous mode counts deauth/disassoc frames per second and alerts when a threshold is crossed
+- [x] **Touchscreen UI**: tap to switch between scan, baseline, and monitor screens
+- [x] **SD card logging**: timestamped alert log in CSV format
+- [x] **RGB LED alerts**: green = quiet, red = alert
 
 ## Hardware
 
@@ -51,10 +51,10 @@ Both detectors are heuristics, so expect some false positives (for example, mesh
 
 ## Roadmap
 
-- [ ] Channel hopping with per-channel activity graph
-- [ ] Probe request logging
-- [ ] BLE tracker detection
-- [ ] Web dashboard over WiFi for remote alerts
+- [x] Channel hopping with per-channel activity graph
+- [x] Probe request logging
+- [x] BLE tracker detection
+- [x] Web dashboard over WiFi for remote alerts
 
 ## Project structure
 
